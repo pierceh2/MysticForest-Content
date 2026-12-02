@@ -49,7 +49,7 @@
       "window": { "start": "12-01", "end": "02-28" },
       "tags": ["snow", "frost", "cosy"],
       "tokenPrice": 10,
-      "enabled": false,
+      "enabled": true,
       "revision": 3
     }
   ],
@@ -109,7 +109,7 @@
       "description": "A cheerful snowman keeps watch with twig arms, a warm scarf and a carrot nose.",
       "tokenPrice": 3,
       "startsUnlocked": false,
-      "enabled": false,
+      "enabled": true,
       "spriteRevision": 1,
       "season": "winter",
       "tags": [
@@ -127,7 +127,7 @@
       "description": "Bright red berries rest on bare branches beneath a quiet dusting of snow.",
       "tokenPrice": 3,
       "startsUnlocked": false,
-      "enabled": false,
+      "enabled": true,
       "spriteRevision": 1,
       "season": "winter",
       "tags": [
@@ -195,7 +195,7 @@
         2,
         2
       ],
-      "enabled": false,
+      "enabled": true,
       "spriteRevision": 1,
       "season": "winter",
       "tags": [
