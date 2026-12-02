@@ -35,15 +35,15 @@ The two tables below are **generated** from `catalog.json` and the `sprites/` fo
 | `ginkgo` (Ginkgo) | tree | - | yes | yes | - | yes |
 | `apple_tree` (Apple Tree) | tree | - | yes | - | yes | yes |
 | `corn_stalks` (Corn Stalks) | tree | autumn | yes | excluded | - | excluded |
-| `snowman` (Snowman (retired)) | tree | winter | yes | excluded | excluded | excluded |
-| `winterberry_bush` (Winterberry Bush (retired)) | tree | winter | yes | excluded | excluded | excluded |
+| `snowman` (Snowman) | tree | winter | yes | excluded | excluded | excluded |
+| `winterberry_bush` (Winterberry Bush) | tree | winter | yes | excluded | excluded | excluded |
 | `cherry_blossom` (Cherry Blossom Tree (retired)) | tree | - | yes | - | - | yes |
 | `shrine` (Shrine) | landmark | - | yes | yes | yes | yes |
 | `pond` (Lily Pond) | landmark | - | yes | yes | yes | yes |
 | `hay_bales` (Hay Bale Stack) | landmark | autumn | yes | excluded | yes | yes |
 | `harvest_table` (Harvest Table) | landmark | thanksgiving | yes | excluded | excluded | excluded |
 | `village_hut` (Village Hut (retired)) | landmark | - | yes | yes | - | yes |
-| `frost_obelisk` (Frost Obelisk (retired)) | landmark | winter | yes | excluded | excluded | excluded |
+| `frost_obelisk` (Frost Obelisk) | landmark | winter | yes | excluded | excluded | excluded |
 | `gold_vein` (Gold Vein (retired)) | landmark | - | yes | excluded | excluded | excluded |
 | `silver_vein` (Silver Vein (retired)) | landmark | - | yes | excluded | excluded | excluded |
 | `bronze_vein` (Bronze Vein (retired)) | landmark | - | yes | excluded | excluded | excluded |
