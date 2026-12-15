@@ -13,6 +13,7 @@ The two tables below are **generated** from `catalog.json` and the `sprites/` fo
 | `fall` | Autumn Leaves | seasonal | autumn | 10-01 to 12-01 | 10 | 4 | cosy, leaves |
 | `thanksgiving_feast` | Thanksgiving Feast | holiday | thanksgiving | 11-15 to 11-30 | 10 | 3 | autumn, harvest, cosy |
 | `winter` | Winter | seasonal | winter | 12-01 to 02-28 | 10 | 3 | snow, frost, cosy |
+| `christmas` | Christmas | holiday | christmas | 12-15 to 12-30 | 10 | 1 | festive, lights, cosy |
 
 <!-- packs:end -->
 
@@ -21,35 +22,40 @@ The two tables below are **generated** from `catalog.json` and the `sprites/` fo
 `yes` means the pack has its own sprite for the item. `-` means a gap: nothing yet, so the default sprite shows. `excluded` means it was left out on purpose (see the table after the grid).
 
 <!-- coverage:start -->
-| Item | Type | Season | `default8bit` | `fall` | `thanksgiving_feast` | `winter` |
-| --- | --- | --- | --- | --- | --- | --- |
-| `oak` (Oak) | tree | - | yes | yes | yes | yes |
-| `pine` (Pine) | tree | - | yes | yes | - | yes |
-| `birch` (Birch) | tree | - | yes | yes | yes | yes |
-| `willow` (Willow) | tree | - | yes | yes | - | yes |
-| `pumpkin` (Pumpkin) | tree | autumn | yes | excluded | yes | excluded |
-| `jack_o_lantern` (Jack-o'-Lantern) | tree | autumn | yes | excluded | excluded | excluded |
-| `scarecrow` (Scarecrow) | tree | autumn | yes | excluded | yes | excluded |
-| `larch` (Larch) | tree | - | yes | yes | - | yes |
-| `maple` (Maple) | tree | - | yes | yes | yes | yes |
-| `ginkgo` (Ginkgo) | tree | - | yes | yes | - | yes |
-| `apple_tree` (Apple Tree) | tree | - | yes | - | yes | yes |
-| `corn_stalks` (Corn Stalks) | tree | autumn | yes | excluded | - | excluded |
-| `snowman` (Snowman) | tree | winter | yes | excluded | excluded | excluded |
-| `winterberry_bush` (Winterberry Bush) | tree | winter | yes | excluded | excluded | excluded |
-| `cherry_blossom` (Cherry Blossom Tree (retired)) | tree | - | yes | - | - | yes |
-| `shrine` (Shrine) | landmark | - | yes | yes | yes | yes |
-| `pond` (Lily Pond) | landmark | - | yes | yes | yes | yes |
-| `hay_bales` (Hay Bale Stack) | landmark | autumn | yes | excluded | yes | yes |
-| `harvest_table` (Harvest Table) | landmark | thanksgiving | yes | excluded | excluded | excluded |
-| `village_hut` (Village Hut (retired)) | landmark | - | yes | yes | - | yes |
-| `frost_obelisk` (Frost Obelisk) | landmark | winter | yes | excluded | excluded | excluded |
-| `gold_vein` (Gold Vein (retired)) | landmark | - | yes | excluded | excluded | excluded |
-| `silver_vein` (Silver Vein (retired)) | landmark | - | yes | excluded | excluded | excluded |
-| `bronze_vein` (Bronze Vein (retired)) | landmark | - | yes | excluded | excluded | excluded |
-| **Reskinned** | | | 24 of 24 | 10 of 24 | 9 of 24 | 13 of 24 |
-| **Left out on purpose** | | | 0 | 12 | 8 | 11 |
-| **Gaps** | | | 0 | 2 | 7 | 0 |
+| Item | Type | Season | `default8bit` | `fall` | `thanksgiving_feast` | `winter` | `christmas` |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `oak` (Oak) | tree | - | yes | yes | yes | yes | yes |
+| `pine` (Pine) | tree | - | yes | yes | - | yes | yes |
+| `birch` (Birch) | tree | - | yes | yes | yes | yes | yes |
+| `willow` (Willow) | tree | - | yes | yes | - | yes | yes |
+| `pumpkin` (Pumpkin) | tree | autumn | yes | excluded | yes | excluded | excluded |
+| `jack_o_lantern` (Jack-o'-Lantern) | tree | autumn | yes | excluded | excluded | excluded | excluded |
+| `scarecrow` (Scarecrow) | tree | autumn | yes | excluded | yes | excluded | excluded |
+| `larch` (Larch) | tree | - | yes | yes | - | yes | yes |
+| `maple` (Maple) | tree | - | yes | yes | yes | yes | yes |
+| `ginkgo` (Ginkgo) | tree | - | yes | yes | - | yes | yes |
+| `apple_tree` (Apple Tree) | tree | - | yes | - | yes | yes | yes |
+| `corn_stalks` (Corn Stalks) | tree | autumn | yes | excluded | - | excluded | excluded |
+| `snowman` (Snowman) | tree | winter | yes | excluded | excluded | excluded | yes |
+| `winterberry_bush` (Winterberry Bush) | tree | winter | yes | excluded | excluded | excluded | yes |
+| `cherry_blossom` (Cherry Blossom Tree (retired)) | tree | - | yes | - | - | yes | yes |
+| `frostbloom_tree` (Frostbloom Tree) | tree | winter | yes | excluded | excluded | excluded | yes |
+| `shrine` (Shrine) | landmark | - | yes | yes | yes | yes | yes |
+| `pond` (Lily Pond) | landmark | - | yes | yes | yes | yes | yes |
+| `hay_bales` (Hay Bale Stack) | landmark | autumn | yes | excluded | yes | yes | yes |
+| `harvest_table` (Harvest Table) | landmark | thanksgiving | yes | excluded | excluded | excluded | excluded |
+| `village_hut` (Village Hut (retired)) | landmark | - | yes | yes | - | yes | yes |
+| `frost_obelisk` (Frost Obelisk) | landmark | winter | yes | excluded | excluded | excluded | yes |
+| `gold_vein` (Gold Vein (retired)) | landmark | - | yes | excluded | excluded | excluded | excluded |
+| `silver_vein` (Silver Vein (retired)) | landmark | - | yes | excluded | excluded | excluded | excluded |
+| `bronze_vein` (Bronze Vein (retired)) | landmark | - | yes | excluded | excluded | excluded | excluded |
+| `snow_lantern_circle` (Snow Lantern Circle) | landmark | winter | yes | excluded | excluded | excluded | yes |
+| `present_pile` (Present Pile) | landmark | christmas | yes | excluded | excluded | excluded | excluded |
+| `santa_chimney` (Santa Chimney) | landmark | christmas | yes | excluded | excluded | excluded | excluded |
+| `santa_sleigh` (Santa Sleigh) | landmark | christmas | yes | excluded | excluded | excluded | excluded |
+| **Reskinned** | | | 29 of 29 | 10 of 29 | 9 of 29 | 13 of 29 | 18 of 29 |
+| **Left out on purpose** | | | 0 | 17 | 13 | 16 | 11 |
+| **Gaps** | | | 0 | 2 | 7 | 0 | 0 |
 
 <!-- coverage:end -->
 
@@ -91,6 +97,32 @@ Add a row here when an item should not get a reskin in a pack, with the reason, 
 | `winter` | `gold_vein` | Mineral veins intentionally use the approved base appearance in every pack. |
 | `winter` | `silver_vein` | Mineral veins intentionally use the approved base appearance in every pack. |
 | `winter` | `bronze_vein` | Mineral veins intentionally use the approved base appearance in every pack. |
+| `fall` | `frostbloom_tree` | Intrinsic snowy base artwork supplies this appearance; approved December 1–February 28 seasonal-store release remains disabled pending native checks. |
+| `fall` | `snow_lantern_circle` | Intrinsic snowy base artwork supplies this appearance; approved December 1–February 28 seasonal-store release remains disabled pending native checks. |
+| `thanksgiving_feast` | `frostbloom_tree` | Intrinsic snowy base artwork supplies this appearance; approved December 1–February 28 seasonal-store release remains disabled pending native checks. |
+| `thanksgiving_feast` | `snow_lantern_circle` | Intrinsic snowy base artwork supplies this appearance; approved December 1–February 28 seasonal-store release remains disabled pending native checks. |
+| `winter` | `frostbloom_tree` | Intrinsic snowy base artwork supplies this appearance; approved December 1–February 28 seasonal-store release remains disabled pending native checks. |
+| `winter` | `snow_lantern_circle` | Intrinsic snowy base artwork supplies this appearance; approved December 1–February 28 seasonal-store release remains disabled pending native checks. |
+| `christmas` | `pumpkin` | Existing purchase/new-placement window closes before Christmas; saved placements use the default sprite. |
+| `christmas` | `jack_o_lantern` | Existing purchase/new-placement window closes before Christmas; saved placements use the default sprite. |
+| `christmas` | `scarecrow` | Existing purchase/new-placement window closes before Christmas; saved placements use the default sprite. |
+| `christmas` | `corn_stalks` | Existing purchase/new-placement window closes before Christmas; saved placements use the default sprite. |
+| `christmas` | `harvest_table` | Existing purchase/new-placement window closes before Christmas; saved placements use the default sprite. |
+| `christmas` | `gold_vein` | Approved base-only vein appearance; no seasonal override or unlock granted. |
+| `christmas` | `silver_vein` | Approved base-only vein appearance; no seasonal override or unlock granted. |
+| `christmas` | `bronze_vein` | Approved base-only vein appearance; no seasonal override or unlock granted. |
+| `fall` | `present_pile` | Intrinsic Christmas default artwork supplies the appearance; disabled release staging does not need another override. |
+| `fall` | `santa_chimney` | Intrinsic Christmas default artwork supplies the appearance; disabled release staging does not need another override. |
+| `fall` | `santa_sleigh` | Intrinsic Christmas default artwork supplies the appearance; disabled release staging does not need another override. |
+| `thanksgiving_feast` | `present_pile` | Intrinsic Christmas default artwork supplies the appearance; disabled release staging does not need another override. |
+| `thanksgiving_feast` | `santa_chimney` | Intrinsic Christmas default artwork supplies the appearance; disabled release staging does not need another override. |
+| `thanksgiving_feast` | `santa_sleigh` | Intrinsic Christmas default artwork supplies the appearance; disabled release staging does not need another override. |
+| `winter` | `present_pile` | Intrinsic Christmas default artwork supplies the appearance; disabled release staging does not need another override. |
+| `winter` | `santa_chimney` | Intrinsic Christmas default artwork supplies the appearance; disabled release staging does not need another override. |
+| `winter` | `santa_sleigh` | Intrinsic Christmas default artwork supplies the appearance; disabled release staging does not need another override. |
+| `christmas` | `present_pile` | Intrinsic Christmas default artwork supplies the appearance; disabled release staging does not need another override. |
+| `christmas` | `santa_chimney` | Intrinsic Christmas default artwork supplies the appearance; disabled release staging does not need another override. |
+| `christmas` | `santa_sleigh` | Intrinsic Christmas default artwork supplies the appearance; disabled release staging does not need another override. |
 <!-- excluded:end -->
 
 ## How to use this when planning a pack
